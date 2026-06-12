@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Office Services — Corporate Supply Excellence</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Cinzel:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <canvas id="loaderCanvas"></canvas>
+    <div class="loader-text">
+      <span class="loader-brand">ELITE OFFICE SERVICES</span>
+      <span class="loader-tagline">Equipping Excellence</span>
+    </div>
+  </div>
+
+  <!-- PARALLAX BACKGROUND LAYERS -->
+  <div class="parallax-layer" id="parallaxDots"></div>
+  <div class="parallax-layer" id="parallaxLines"></div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/images/logo.png" alt="Elite Office Services" class="nav-logo-img" />
+        <div class="nav-logo-text">
+          <span class="nav-logo-primary">ELITE</span>
+          <span class="nav-logo-secondary">OFFICE SERVICES</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about"><span>About</span></a></li>
+        <li><a href="#services"><span>Services</span></a></li>
+        <li><a href="#products"><span>Products</span></a></li>
+        <li><a href="#process"><span>Process</span></a></li>
+        <li><a href="#contact" class="nav-cta"><span>Contact</span></a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-layout">
+      <div class="hero-content" id="heroContentParallax">
+        <p class="hero-eyebrow">Corporate Supply Excellence</p>
+        <h1 class="hero-headline">
+          See Beyond the<br/>
+          <em>Ordinary Supply</em>
+        </h1>
+        <p class="hero-body">Premium beverages, curated snacks, and enterprise-grade technology — procured, managed, and delivered to your organisation with uncompromising precision.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary"><span>Schedule a Consultation</span></a>
+          <a href="#products" class="btn-ghost"><span>View Catalogue</span></a>
+        </div>
+        <div class="face-indicators">
+          <div class="face-pill active" data-face="0"><span class="pill-icon">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+          </span><span>Beverages</span></div>
+          <div class="face-pill" data-face="1"><span class="pill-icon">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2h18l-2 7H5L3 2z"/><path d="M5 9v13h14V9"/></svg>
+          </span><span>Snacks</span></div>
+          <div class="face-pill" data-face="2"><span class="pill-icon">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </span><span>Technology</span></div>
+          <div class="face-pill" data-face="3"><span class="pill-icon">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </span><span>Elite</span></div>
+        </div>
+      </div>
+      <div class="hero-triangle-wrap" id="heroTriParallax">
+        <canvas id="heroTriangleCanvas"></canvas>
+        <div class="triangle-face-label" id="faceLabelEl">
+          <span class="face-label-dot"></span>
+          <span class="face-label-text" id="faceLabelText">Beverages</span>
+        </div>
+        <div class="triangle-hint">
+          <span class="triangle-hint-line"></span>
+          <span>Drag &amp; rotate</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE TICKER -->
+  <section id="ticker">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span class="ticker-item">Office Coffee Programmes</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Wellness Tea Selections</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Pantry Management</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Enterprise Laptop Supply</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Device Lifecycle Management</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Healthy Snack Curation</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Hydration &amp; Beverage Solutions</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Peripheral Procurement</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Single Vendor Contracts</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Dedicated Account Management</span><span class="ticker-sep">◆</span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span class="ticker-item">Office Coffee Programmes</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Wellness Tea Selections</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Pantry Management</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Enterprise Laptop Supply</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Device Lifecycle Management</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Healthy Snack Curation</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Hydration &amp; Beverage Solutions</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Peripheral Procurement</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Single Vendor Contracts</span><span class="ticker-sep">◆</span>
+        <span class="ticker-item">Dedicated Account Management</span><span class="ticker-sep">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner about-grid">
+      <div class="about-visual parallax-card" data-depth="30">
+        <canvas id="aboutCanvas"></canvas>
+        <div class="about-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>ISO Certified</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2 class="section-title">The Standard Behind<br/><em>Every Great Workplace</em></h2>
+        <p class="about-text">Elite Office Services is a corporate supply house — helping organisations equip their workplaces the way a trusted partner would, not a transactional vendor. From the first cup of coffee in the morning to the laptop on every desk, we manage the details so your team can focus on theirs.</p>
+        <p class="about-text">Our supply chain is meticulously managed, our product range constantly elevated, and our relationships with clients built on transparency, reliability, and mutual growth.</p>
+        <div class="about-tags">
+          <span>Verified Sourcing</span>
+          <span>Single Invoice</span>
+          <span>Pan-India Delivery</span>
+          <span>Dedicated Accounts</span>
+          <span>Compliance Ready</span>
+          <span>Asset Management</span>
+          <span>Sustainability Focus</span>
+          <span>24/7 Support</span>
+        </div>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+            <div><strong>On-Time, Every Time</strong><span>Scheduled deliveries aligned to your operational rhythm</span></div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+            <div><strong>Quality Assured</strong><span>Every product vetted to the highest corporate standard</span></div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <div><strong>Dedicated Account Management</strong><span>A single point of contact for your entire supply relationship</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERED SERVICES -->
+  <section id="services">
+    <div class="section-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Core Services</p>
+        <h2 class="section-title">We Turn Office Supply<br/>Into a *Managed Asset*</h2>
+        <p class="section-subtitle">Think of your workplace provisioning the way you'd think of payroll or facilities — fully managed, fully accountable, completely off your plate.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card parallax-card" data-depth="18">
+          <div class="service-number">01</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.3"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h4>Beverage Programme Design</h4>
+          <p>Coffee, tea, and hydration ranges curated and stocked on a recurring schedule — with machine provisioning and consumption analytics included.</p>
+          <a href="#products" class="service-link"><span>Explore Beverages</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="service-card parallax-card" data-depth="18">
+          <div class="service-number">02</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.3"><path d="M3 2h18l-2 7H5L3 2z"/><path d="M5 9v13h14V9"/><path d="M9 13h6"/></svg>
+          </div>
+          <h4>Snack &amp; Pantry Management</h4>
+          <p>Nutritionist-curated snack assortments and a fully managed pantry programme — automated replenishment, zero administrative overhead.</p>
+          <a href="#products" class="service-link"><span>Explore Snacks</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="service-card parallax-card" data-depth="18">
+          <div class="service-number">03</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.3"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h4>Technology Procurement</h4>
+          <p>Authorised enterprise laptop and peripheral supply with volume contracts, pre-configured deployment, and warranty management.</p>
+          <a href="#products" class="service-link"><span>Explore Technology</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="service-card parallax-card" data-depth="18">
+          <div class="service-number">04</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.3"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h4>Asset Lifecycle &amp; IT Asset Management</h4>
+          <p>End-to-end device tracking, scheduled refresh cycles, secure decommissioning, and refurbishment — protecting your investment and data.</p>
+          <a href="#products" class="service-link"><span>Explore Lifecycle</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="section-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Catalogue</p>
+        <h2 class="section-title">Products Crafted for<br/><em>Corporate Performance</em></h2>
+        <p class="section-subtitle">Three focused categories, one trusted supplier — everything your workplace needs, sourced with care and delivered with precision.</p>
+      </div>
+      <div class="product-tabs">
+        <button class="tab-btn active" data-tab="beverages">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          Beverages
+        </button>
+        <button class="tab-btn" data-tab="snacks">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2h18l-2 7H5L3 2z"/><path d="M5 9v13h14V9"/><path d="M9 13h6"/></svg>
+          Snacks
+        </button>
+        <button class="tab-btn" data-tab="technology">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          Technology
+        </button>
+      </div>
+      <div class="product-panel active" id="tab-beverages">
+        <div class="product-hero-banner">
+          <canvas id="bevCanvas" class="product-canvas"></canvas>
+          <div class="product-banner-content">
+            <h3>Premium Beverages</h3>
+            <p>From artisanal coffee blends to hydration essentials, our beverage range keeps your workforce focused, energised, and satisfied throughout every working hour.</p>
+          </div>
+        </div>
+        <div class="product-cards">
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+            <h4>Office Coffee Solutions</h4>
+            <p>Single-origin beans, espresso blends, and pod systems tailored for high-volume office use.</p>
+            <ul class="product-features"><li>Premium single-origin roasts</li><li>Espresso &amp; filter options</li><li>Machine provisioning available</li></ul>
+          </div>
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            <h4>Wellness &amp; Herbal Teas</h4>
+            <p>Curated wellness teas promoting mental clarity — ideal for meeting rooms and breakout spaces.</p>
+            <ul class="product-features"><li>30+ premium blends</li><li>Individually wrapped sachets</li><li>Branded packaging available</li></ul>
+          </div>
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><path d="M12 2v6"/><path d="M9 4l3-2 3 2"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M8 12h8"/><path d="M8 16h4"/></svg></div>
+            <h4>Hydration &amp; Juice Range</h4>
+            <p>Mineral water, sparkling variants, and cold-pressed juice for client-facing environments.</p>
+            <ul class="product-features"><li>Still &amp; sparkling mineral water</li><li>Cold-pressed juice selection</li><li>Eco-conscious packaging</li></ul>
+          </div>
+        </div>
+      </div>
+      <div class="product-panel" id="tab-snacks">
+        <div class="product-hero-banner">
+          <canvas id="snackCanvas" class="product-canvas"></canvas>
+          <div class="product-banner-content">
+            <h3>Curated Snacks</h3>
+            <p>Thoughtfully selected snacks that bridge the gap between meals, sustain energy, and signal to your team that their wellbeing is a priority.</p>
+          </div>
+        </div>
+        <div class="product-cards">
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <h4>Healthy Snack Boxes</h4>
+            <p>Nutritionist-curated assortments including trail mixes, roasted nuts, protein bars, and dried fruits.</p>
+            <ul class="product-features"><li>Nutritionist-approved selections</li><li>Allergen-labelled packaging</li><li>Monthly curation updates</li></ul>
+          </div>
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72"/></svg></div>
+            <h4>International Biscuits</h4>
+            <p>Premium biscuits and confections for client meetings, boardrooms, and hospitality trays.</p>
+            <ul class="product-features"><li>Imported European selections</li><li>Branded gift box options</li><li>Seasonal specialty ranges</li></ul>
+          </div>
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+            <h4>Pantry Staples Programme</h4>
+            <p>A comprehensive pantry stocking service managed entirely by our team.</p>
+            <ul class="product-features"><li>Automated replenishment</li><li>Usage analytics dashboard</li><li>Zero-waste pledge options</li></ul>
+          </div>
+        </div>
+      </div>
+      <div class="product-panel" id="tab-technology">
+        <div class="product-hero-banner">
+          <canvas id="techCanvas" class="product-canvas"></canvas>
+          <div class="product-banner-content">
+            <h3>Enterprise Technology</h3>
+            <p>Enterprise-grade laptops and peripherals sourced directly from authorised distributors, configured for your environment.</p>
+          </div>
+        </div>
+        <div class="product-cards">
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+            <h4>Business Laptops</h4>
+            <p>Authorised supply of enterprise laptops — bulk procurement, asset management, and warranty handling.</p>
+            <ul class="product-features"><li>Dell, HP, Lenovo, Apple fleet</li><li>Volume pricing contracts</li><li>Pre-configured OS deployment</li></ul>
+          </div>
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+            <h4>Peripherals &amp; Accessories</h4>
+            <p>Ergonomic keyboards, precision mice, monitors, docking stations for productivity and employee wellbeing.</p>
+            <ul class="product-features"><li>Ergonomic certified products</li><li>Unified brand procurement</li><li>Cable &amp; connectivity management</li></ul>
+          </div>
+          <div class="product-card parallax-card" data-depth="20">
+            <div class="product-card-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+            <h4>Device Lifecycle Management</h4>
+            <p>End-to-end asset tracking, refresh cycles, secure decommissioning, and refurbishment programmes.</p>
+            <ul class="product-features"><li>Asset tagging &amp; inventory</li><li>Secure data destruction</li><li>Refresh cycle planning</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="section-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Methodology</p>
+        <h2 class="section-title">From Enquiry to<br/><em>Ongoing Excellence</em></h2>
+        <p class="section-subtitle">A structured onboarding process that turns your office supply into a managed, predictable, and continuously improving function.</p>
+      </div>
+      <div class="process-list">
+        <div class="process-item">
+          <div class="process-number">01</div>
+          <div class="process-body">
+            <h4>Discovery &amp; Needs Assessment</h4>
+            <p>We assess your current consumption, headcount, office layout, and existing vendor arrangements to map out exactly what your organisation needs.</p>
+          </div>
+          <div class="process-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        </div>
+        <div class="process-item">
+          <div class="process-number">02</div>
+          <div class="process-body">
+            <h4>Tailored Proposal &amp; Contract</h4>
+            <p>A transparent, itemised proposal covering products, pricing, delivery cadence, and service levels — structured into a single consolidated contract.</p>
+          </div>
+          <div class="process-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.4"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        </div>
+        <div class="process-item">
+          <div class="process-number">03</div>
+          <div class="process-body">
+            <h4>Onboarding &amp; First Delivery</h4>
+            <p>Our logistics team schedules the first delivery cycle, sets up pantry/IT infrastructure, and assigns your dedicated account manager.</p>
+          </div>
+          <div class="process-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.4"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        </div>
+        <div class="process-item">
+          <div class="process-number">04</div>
+          <div class="process-body">
+            <h4>Recurring Fulfilment</h4>
+            <p>Scheduled deliveries continue automatically based on agreed cadence — with real-time tracking and proactive substitution communication.</p>
+          </div>
+          <div class="process-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.4"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></div>
+        </div>
+        <div class="process-item">
+          <div class="process-number">05</div>
+          <div class="process-body">
+            <h4>Review &amp; Continuous Improvement</h4>
+            <p>Quarterly business reviews with your account manager — refining the catalogue, pricing, and service levels as your organisation evolves.</p>
+          </div>
+          <div class="process-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.4"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US / COVERAGE -->
+  <section id="why-us">
+    <div class="section-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Advantage</p>
+        <h2 class="section-title">The Standard That<br/><em>Sets Us Apart</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card parallax-card" data-depth="25"><div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Verified Sourcing</h4><p>Every product in our catalogue is sourced from verified, authorised suppliers — eliminating counterfeit risk.</p></div>
+        <div class="why-card featured parallax-card" data-depth="25"><div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><h4>Single Supplier Simplicity</h4><p>Consolidate beverages, snacks, and technology into one vendor relationship. One invoice, one standard.</p><span class="why-badge">Most Valued</span></div>
+        <div class="why-card parallax-card" data-depth="25"><div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h4>Transparent Pricing</h4><p>No hidden fees, no opaque margins. Our pricing is open, contract-based, and reviewed quarterly.</p></div>
+        <div class="why-card parallax-card" data-depth="25"><div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h4>Last-Mile Delivery</h4><p>Our logistics network covers metro and peripheral business districts, reaching your floor on time.</p></div>
+        <div class="why-card parallax-card" data-depth="25"><div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h4>Compliance Ready</h4><p>All products carry relevant certifications — FSSAI for consumables, CE/BIS for electronics.</p></div>
+        <div class="why-card parallax-card" data-depth="25"><div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h4>Dedicated Response</h4><p>Your account manager responds within four business hours, guaranteed — priority line for urgent needs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Client Voices</p>
+        <h2 class="section-title">What Our Partners<br/><em>Say About Us</em></h2>
+      </div>
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="testimonial-quote"><svg width="32" height="32" viewBox="0 0 24 24" fill="#D4AF37" opacity="0.3"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+          <p class="testimonial-text">Elite Office Services transformed our workplace provisioning. Their technology procurement team saved us 22% on our last laptop refresh cycle.</p>
+          <div class="testimonial-author"><div class="author-avatar">RS</div><div class="author-info"><strong>Rajan Subramaniam</strong><span>Head of Operations, Zenith Financial Services</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote"><svg width="32" height="32" viewBox="0 0 24 24" fill="#D4AF37" opacity="0.3"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+          <p class="testimonial-text">The beverage and snack curation is exceptional. Our clients consistently comment on the quality during meetings, and our team productivity has genuinely improved.</p>
+          <div class="testimonial-author"><div class="author-avatar">PM</div><div class="author-info"><strong>Priya Menon</strong><span>Facilities Manager, Apex Consulting Group</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote"><svg width="32" height="32" viewBox="0 0 24 24" fill="#D4AF37" opacity="0.3"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+          <p class="testimonial-text">What distinguishes Elite is their accountability. When there is a delay, they communicate proactively and resolve it before it becomes an issue for us.</p>
+          <div class="testimonial-author"><div class="author-avatar">AK</div><div class="author-info"><strong>Arjun Krishnamurthy</strong><span>VP Administration, Sterling Tech Park</span></div></div>
+        </div>
+      </div>
+      <div class="testimonial-nav">
+        <button class="t-prev" id="tPrev" aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <div class="t-dots" id="tDots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+        <button class="t-next" id="tNext" aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Your Office,<br/><em>On a Better Footing</em></h2>
+        <p class="contact-intro">If you're an office manager, founder, or procurement lead ready to consolidate and elevate your workplace supply — let's talk. The first conversation is always about your operations, not our catalogue.</p>
+        <div class="contact-details">
+          <div class="contact-item"><span class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.78a16 16 0 0 0 6.29 6.29l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><span class="contact-label">Phone</span><a href="tel:+914400000000">+91 44 0000 0000</a></div></div>
+          <div class="contact-item"><span class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span><div><span class="contact-label">Email</span><a href="mailto:enquiries@eliteofficeservices.com">enquiries@eliteofficeservices.com</a></div></div>
+          <div class="contact-item"><span class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><span class="contact-label">Headquarters</span><address>14, Rajiv Gandhi Salai, OMR, Chennai — 600097</address></div></div>
+          <div class="contact-item"><span class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><div><span class="contact-label">Business Hours</span><span>Monday – Friday, 9:00 AM – 6:30 PM IST</span></div></div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group"><label for="fname">First Name</label><input type="text" id="fname" name="fname" placeholder="Arjun" required /></div>
+            <div class="form-group"><label for="lname">Last Name</label><input type="text" id="lname" name="lname" placeholder="Sharma" required /></div>
+          </div>
+          <div class="form-group"><label for="company">Company Name</label><input type="text" id="company" name="company" placeholder="Your Organisation" required /></div>
+          <div class="form-group"><label for="email">Business Email</label><input type="email" id="email" name="email" placeholder="arjun@company.com" required /></div>
+          <div class="form-group"><label for="interest">Area of Interest</label>
+            <select id="interest" name="interest" required>
+              <option value="" disabled selected>Select a category</option>
+              <option value="beverages">Beverages</option>
+              <option value="snacks">Snacks &amp; Pantry</option>
+              <option value="technology">Technology &amp; Laptops</option>
+              <option value="all">All Categories</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">Your Message</label><textarea id="message" name="message" rows="4" placeholder="Describe your requirements..."></textarea></div>
+          <button type="submit" class="btn-primary form-submit"><span>Send Enquiry</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></button>
+          <div class="form-success" id="formSuccess"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span>Your enquiry has been received. We will respond within one business day.</span></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <img src="assets/images/logo.png" alt="Elite Office Services" class="nav-logo-img" />
+          <div class="nav-logo-text"><span class="nav-logo-primary">ELITE</span><span class="nav-logo-secondary">OFFICE SERVICES</span></div>
+        </a>
+        <p class="footer-desc">Premium corporate supply solutions — beverages, snacks, and enterprise technology — delivered with precision.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col"><h5>Company</h5><a href="#about">About Us</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+        <div class="footer-col"><h5>Products</h5><a href="#products">Beverages</a><a href="#products">Snacks &amp; Pantry</a><a href="#products">Enterprise Laptops</a><a href="#products">Peripherals</a></div>
+        <div class="footer-col"><h5>Contact</h5><a href="tel:+914400000000">+91 44 0000 0000</a><a href="mailto:enquiries@eliteofficeservices.com">enquiries@eliteofficeservices.com</a><address>OMR, Chennai — 600097</address></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Elite Office Services. All rights reserved.</span>
+      <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
